@@ -1,0 +1,12 @@
+From: Anita <anita@narmada.example>
+Date: 2026-09-12
+
+Dear Accounts Team,
+
+We would like to confirm that payment for our Purchase Order NAR/PO/26/129 has been completed. The amount of INR 69,534.35 was paid on 12/09/2026. Kindly acknowledge receipt of the payment at your earliest convenience.
+
+Thank you for your cooperation.
+
+Best regards,  
+Anita  
+Narmada Software Pvt Ltd

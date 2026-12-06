@@ -1,0 +1,41 @@
+customer_id,legal_name,known_aliases,notes
+C001,Bluefin Foods LLC,BLUEFIN FOODS; BLUEFIN FOODS,Invoices raised in USD; customer remits by SWIFT.
+C002,Vertex Software LLC,VERTEX SOFTWARE; VERTEX SOFTW,Invoices raised in USD; customer remits by SWIFT.
+C003,Coastal Infra Corp,COASTAL INFRA,Invoices raised in USD; customer remits by SWIFT.
+C004,Bluefin Packaging SAS,BLUEFIN PACKAGING,Invoices raised in EUR; customer remits by SWIFT.
+C005,Pinnacle Foods SAS,,Invoices raised in EUR; customer remits by SWIFT.
+C006,Coastal Hospitality LLP,COASTAL HOSPITALITY; COASTAL HOSPI,
+C007,Tarang Foods Private Limited,TARANG FOODS,
+C008,Kaveri Motors LLP,KAVERI MOTORS,
+C009,Northwind Motors LLP,,Customer trades as 'QuickKart' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C010,Crestline Software Private Limited,CRESTLINE SOFTWARE; CRESTLINE SOFTW,Customer trades as 'StyleLoop' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C011,Narmada Software Pvt Ltd,NARMADA SOFTWARE,Customer trades as 'GadgetGuru' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C012,Pinnacle Technologies Pvt Ltd,PINNACLE TECHNOLOGIES,
+C013,Falcon Pharma Ltd,FALCON PHARMA,Customer trades as 'HomeHaven' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C014,Harbor Logistics Private Limited,HARBOR LOGISTICS; HARBOR LOGIS,Customer trades as 'FarmDirect' and settles through a payment gateway; gateway charges are borne by Kestrel.
+C015,Westbrook Chemicals Pvt Ltd,WESTBROOK CHEMICALS; WESTBROOK CHEMI,
+C016,Jupiter Foods Pvt Ltd,,
+C017,Vertex Foods Pvt Ltd,,
+C018,Brightpath Engineering LLP,BRIGHTPATH ENGINEERING,
+C019,Orion Hospitality LLP,ORION HOSPITALITY; ORION HOSPI,
+C020,Polaris Software Pvt Ltd,POLARIS SOFTWARE; POLARIS SOFTW,
+C021,Zenith Textiles Private Limited,ZENITH TEXTILES; ZENITH TEXTI,
+C022,Narmada Pharma Ltd,NARMADA PHARMA,
+C023,Lotus Hospitality LLP,,
+C024,Indus Engineering LLP,,
+C025,Zenith Motors Pvt Ltd,ZENITH MOTORS; ZENITH MOTOR,
+C026,Northwind Infra Ltd,NORTHWIND INFRA,
+C027,Saffron Hospitality LLP,SAFFRON HOSPITALITY,
+C028,Orion Chemicals Pvt Ltd,,
+C029,Aarav Healthcare LLP,AARAV HEALTHCARE; AARAV HEALT,"Fortnightly retainer, fixed fee, net 15."
+C030,Crestline Packaging Pvt Ltd,CRESTLINE PACKAGING,"Fortnightly retainer, fixed fee, net 15."
+C031,Rudra Software LLP,RUDRA SOFTWARE; RUDRA SOFTW,
+C032,Deccan Electronics Ltd,DECCAN ELECTRONICS,
+C033,Lotus Textiles Ltd,LOTUS TEXTILES,
+C034,Zenith Logistics Private Limited,ZENITH LOGISTICS; ZENITH LOGIS,"Fortnightly retainer, fixed fee, net 15."
+C035,Opal Motors Pvt Ltd,,
+C036,Kalpa Healthcare Pvt Ltd,KALPA HEALTHCARE; KALPA HEALT,
+C037,Evergreen Packaging LLP,EVERGREEN PACKAGING; EVERGREEN PACKA,
+C038,Kaveri Pharma LLP,KAVERI PHARMA,
+C039,Silverline Agro Ltd,SILVERLINE AGRO,
+C040,Summit Motors Private Limited,,

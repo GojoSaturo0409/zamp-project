@@ -1,0 +1,18 @@
+From: Amit <amit@northwind.example>
+Date: 2026-08-23
+
+Dear Kestrel Supplies Accounts Team,
+
+This is to inform you that the payment for the August forklift rental invoice for Nagpur has been approved. The amount of INR 4,13,000.00 will be released in the coming days.
+
+Please find the payment details below:
+
+| Description               | Amount           |
+|---------------------------|------------------|
+| August Forklift Rental - Nagpur | INR 4,13,000.00 |
+
+Thank you for your cooperation.
+
+Best regards,  
+Amit  
+Northwind Infra Ltd.

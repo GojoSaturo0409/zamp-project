@@ -1,0 +1,18 @@
+From: John <john@deccan.example>
+Date: 2026-08-09
+
+Dear Accounts Team,
+
+We would like to inform you that payment has been made for our PO PO-8192. Please find the payment details below:
+
+| PO Number | Amount       | Payment Date | Bank Reference (UTR) |
+|-----------|--------------|--------------|----------------------|
+| PO-8192   | Rs.5,310.00  | 08 Aug       | 642525433848         |
+
+Kindly confirm receipt of the payment at your earliest convenience.
+
+Thank you.
+
+Best regards,  
+John  
+Deccan Electronics Ltd.

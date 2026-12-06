@@ -1,0 +1,15 @@
+From: John <john@jupiter.example>
+Date: 2026-10-20
+
+Dear Accounts Team,
+
+Please be informed that payment has been made for the invoice KS/26-27/0421. Details are as follows:
+
+Invoice Number   Amount         Payment Date  
+KS/26-27/0421     Rs.37,206.58      20 Oct
+
+Kindly confirm receipt of the payment.
+
+Best regards,  
+John  
+Jupiter Foods Pvt Ltd

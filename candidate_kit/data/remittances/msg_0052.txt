@@ -1,0 +1,16 @@
+From: John <john@deccan.example>
+Date: 2026-08-16
+
+Dear Kestrel Supplies Accounts Team,
+
+We are writing to inform you that the payment related to our purchase order PO-7038 has been approved and will be released in the coming days. Please find the payment details below:
+
+Item                  | Amount  
+----------------------|---------  
+PO-7038               | ₹0.32 lakh  
+
+Thank you for your cooperation.
+
+Best regards,  
+John  
+Deccan Electronics Ltd.

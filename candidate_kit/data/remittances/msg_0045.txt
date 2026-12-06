@@ -1,0 +1,20 @@
+From: Vikram <vikram@zenith.example>
+Date: 2026-07-20
+
+Dear Accounts Team,
+
+Please find below the payment details from Vikram at Zenith Motors Pvt Ltd for your reference:
+
+Item           | Quantity | Amount  
+-------------- | -------- | -------  
+Auto Parts     | 50       | 75,000  
+Lubricants     | 30       | 12,000  
+Filters        | 20       | 8,000  
+
+Could you kindly provide a copy of the delivery challan for these items for our records?
+
+Thank you for your assistance.
+
+Best regards,  
+Vikram  
+Zenith Motors Pvt Ltd

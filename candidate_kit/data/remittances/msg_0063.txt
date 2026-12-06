@@ -1,0 +1,12 @@
+From: Meera <meera@bluefin.example>
+Date: 2026-08-28
+
+Dear Accounts Team,
+
+We wish to inform you that payment for reference #430 has been successfully made. The amount of ₹0.79 lakh was credited to your account on Wednesday. Please verify and confirm receipt at your earliest convenience.
+
+Thank you for your cooperation.
+
+Best regards,  
+Meera  
+Bluefin Foods LLC

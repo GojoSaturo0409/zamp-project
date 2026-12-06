@@ -1,0 +1,22 @@
+@page { size: A4; margin: 16mm 14mm 16mm 14mm; }
+body { font-family: "DejaVu Sans", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Gujarati", "Noto Sans Tamil",
+       "Noto Sans Bengali", sans-serif; font-size: 10pt; line-height: 1.4; color: #1a1a1a; max-width: none; margin: 0; }
+header#title-block-header { text-align: center; margin: 30mm 0 12mm 0; page-break-after: always; }
+header h1.title { font-size: 22pt; margin-bottom: 4mm; }
+header p.subtitle { font-size: 13pt; color: #444; }
+nav#TOC { page-break-after: always; font-size: 9pt; }
+nav#TOC ul { list-style: none; padding-left: 1.2em; }
+h1 { font-size: 16pt; border-bottom: 2px solid #333; padding-bottom: 2px; margin-top: 10mm; page-break-before: always; }
+h2 { font-size: 13pt; margin-top: 7mm; border-bottom: 1px solid #bbb; }
+h3 { font-size: 11pt; margin-top: 5mm; }
+h4, h5, h6 { font-size: 10pt; }
+h1, h2, h3, h4 { page-break-after: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 3mm 0; font-size: 8.5pt; page-break-inside: auto; }
+tr { page-break-inside: avoid; }
+th, td { border: 1px solid #bbb; padding: 2px 4px; vertical-align: top; text-align: left; word-break: break-word; }
+th { background: #eee; }
+code { font-family: "DejaVu Sans Mono", "Noto Sans Mono", "Noto Sans Devanagari", "Noto Sans Gujarati", "Noto Sans Tamil", "Noto Sans Bengali", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gurmukhi", "Lohit Tamil", monospace; font-size: 8.5pt; background: #f4f4f4; }
+pre { font-family: "DejaVu Sans Mono", "Noto Sans Mono", "Noto Sans Devanagari", "Noto Sans Gujarati", "Noto Sans Tamil", "Noto Sans Bengali", "Noto Sans Telugu", "Noto Sans Kannada", "Noto Sans Malayalam", "Noto Sans Gurmukhi", "Lohit Tamil", monospace; font-size: 7pt; line-height: 1.25;
+      background: #f7f7f7; border: 1px solid #ddd; padding: 3mm; white-space: pre-wrap; word-break: break-all; }
+pre code { font-size: 7pt; background: none; }
+blockquote { border-left: 3px solid #999; margin-left: 0; padding-left: 4mm; color: #333; }

@@ -1,0 +1,14 @@
+From: Vikram <vikram@zenith.example>
+Date: 2026-08-22
+
+Dear Accounts Team,
+
+This is to inform you that payment against our Purchase Order PO-7094 has been made. An amount of ₹0.21 lakh was transferred on 22 Aug. The bank reference (UTR) for this transaction is 642525586727.
+
+Please confirm receipt of the payment at your earliest convenience.
+
+Thank you.
+
+Best regards,  
+Vikram  
+Zenith Motors Pvt Ltd

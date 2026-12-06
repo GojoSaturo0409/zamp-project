@@ -1,0 +1,10 @@
+{"sheet": "default", "elapsed_s": 31.6, "peak_rss_mb": 43, "llm_calls": 138, "llm_usd": 0.0248, "correct": 2335, "wrong": 3, "review_right": 116, "review_wrong": 13, "score_inr": 1183189, "score_pct": 92.7} seed 1
+{"sheet": "default", "elapsed_s": 35.6, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2401, "wrong": 1, "review_right": 119, "review_wrong": 18, "score_inr": 1220264, "score_pct": 93.0} seed 2
+{"sheet": "default", "elapsed_s": 35.6, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2282, "wrong": 4, "review_right": 167, "review_wrong": 20, "score_inr": 1164164, "score_pct": 90.7} seed 3
+{"sheet": "lenient", "elapsed_s": 31.6, "peak_rss_mb": 44, "llm_calls": 138, "llm_usd": 0.0248, "correct": 2354, "wrong": 3, "review_right": 101, "review_wrong": 17, "score_inr": 1198337, "score_pct": 93.8} seed 1
+{"sheet": "lenient", "elapsed_s": 35.5, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2424, "wrong": 1, "review_right": 106, "review_wrong": 25, "score_inr": 1236179, "score_pct": 94.3} seed 2
+{"sheet": "lenient", "elapsed_s": 35.6, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2309, "wrong": 4, "review_right": 151, "review_wrong": 25, "score_inr": 1186929, "score_pct": 92.5} seed 3
+{"sheet": "harsh", "elapsed_s": 31.6, "peak_rss_mb": 44, "llm_calls": 138, "llm_usd": 0.0248, "correct": 2237, "wrong": 2, "review_right": 0, "review_wrong": 0, "score_inr": 1107867, "score_pct": 86.8} seed 1
+{"sheet": "harsh", "elapsed_s": 35.6, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2300, "wrong": 1, "review_right": 0, "review_wrong": 0, "score_inr": 1144293, "score_pct": 87.3} seed 2
+{"sheet": "harsh", "elapsed_s": 35.6, "peak_rss_mb": 44, "llm_calls": 154, "llm_usd": 0.0277, "correct": 2201, "wrong": 1, "review_right": 0, "review_wrong": 0, "score_inr": 1094793, "score_pct": 85.3} seed 3
+scale60 {"data": {"customers": 400, "invoices": 7055, "bank": 7199, "emails": 5175, "scans": 291, "truth_groups": 5185}, "elapsed_s": 64.2, "peak_rss_mb": 67, "llm_calls": 291, "correct": 4566, "wrong": 6, "score_pct": 90.2}

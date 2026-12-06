@@ -1,0 +1,16 @@
+From: Amit <amit@evergreen.example>
+Date: 2026-09-02
+
+Dear Kestrel Supplies Accounts Team,
+
+Please find below the details of the payment made from Evergreen Packaging LLP regarding our PO EVE/PO/26/167:
+
+| PO Number         | Payment Date | Amount        | Bank Reference (UTR)  |
+|-------------------|--------------|---------------|-----------------------|
+| EVE/PO/26/167     | Yesterday    | INR 31,718.82 | 642527335594          |
+
+Kindly confirm receipt of the payment.
+
+Best regards,  
+Amit  
+Evergreen Packaging LLP

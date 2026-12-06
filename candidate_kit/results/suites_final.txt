@@ -1,0 +1,10 @@
+test_adversarial|Ran 63 tests in 1.793s OK 
+test_worst_cases|Ran 180 tests in 3.074s OK 
+test_redteam_independent|Ran 30 tests in 0.310s OK 
+test_metamorphic_fuzz|Ran 8 tests in 5.337s OK 
+test_generated_adversarial|Ran 1 test in 2.415s OK generated worlds: 320, multi-condition (>=5): 213, undecidable (truth not knowable, must not be matched): 69, target recall 195/306 
+test_finops_core|Ran 29 tests in 0.905s OK 
+test_finops_distributed|Ran 23 tests in 4.951s OK 
+test_finops_review_regressions|Ran 8 tests in 0.281s OK 
+test_finops_platform_gaps|Ran 6 tests in 4.143s OK 
+test_real_llm|Ran 3 tests in 0.000s OK (skipped=3) 

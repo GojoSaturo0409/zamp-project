@@ -1,0 +1,18 @@
+From: John <john@jupiter.example>
+Date: 2026-09-14
+
+Dear Accounts Team,
+
+Please find below the payment details for your reference:
+
+Invoice Number | Amount    | Payment Date | Bank Reference (UTR)  
+-------------- | --------- | ------------ | ---------------------  
+KS/26-27/0449  | ₹0.13 lakh | 12 Sep       | 642524923878         
+
+This payment has been made by John from Jupiter Foods Pvt Ltd.
+
+Kindly confirm receipt.
+
+Best regards,  
+John  
+Jupiter Foods Pvt Ltd

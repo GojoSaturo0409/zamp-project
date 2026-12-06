@@ -1,0 +1,18 @@
+From: Kavya <kavya@lotus.example>
+Date: 2026-09-11
+
+Dear Accounts Team,
+
+This is to inform you that payment has been made for bill no. 519. Please find the details below:
+
+Bill No. | Amount        | Payment Date  
+---------|---------------|--------------  
+519      | INR 69,670.05 | 11 Sep       
+
+We have deducted the 1% early-payment discount of Rs.703.74 from the invoice total of INR 70,373.79.
+
+Kindly confirm receipt of the payment.
+
+Best regards,  
+Kavya  
+Lotus Textiles Ltd.

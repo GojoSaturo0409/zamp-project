@@ -1,0 +1,16 @@
+From: Meera <meera@orion.example>
+Date: 2026-09-14
+
+Dear Accounts Team,
+
+This email is to inform you that the payment for the July security services invoice for Chennai has been approved and will be released in the coming days. Please find the payment details below:
+
+| Description                 | Amount    |
+|-----------------------------|-----------|
+| July Security Services - Chennai | ₹1.19 lakh |
+
+Thank you for your cooperation.
+
+Best regards,  
+Meera  
+Orion Chemicals Pvt Ltd

@@ -1,0 +1,19 @@
+From: Lukas <lukas@crestline.example>
+Date: 2026-09-09
+
+Dear Accounts Team,
+
+Please find below the payment details from Lukas at Crestline Packaging Pvt Ltd to Kestrel Supplies:
+
+Item               | Quantity | Amount Paid  
+-------------------|----------|--------------  
+Packaging Boxes    | 100      | $500  
+Bubble Wrap Rolls  | 50       | $250  
+
+Kindly provide a copy of the delivery challan for our records.
+
+Thank you for your assistance.
+
+Best regards,  
+Lukas  
+Crestline Packaging Pvt Ltd

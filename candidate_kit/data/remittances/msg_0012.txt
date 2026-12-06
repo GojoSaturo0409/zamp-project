@@ -1,0 +1,17 @@
+From: Kavya <kavya@tarang.example>
+Date: 2026-09-09
+
+Dear Kestrel Supplies Accounts Team,
+
+This is to inform you that payment has been made from Kavya at Tarang Foods Private Limited for our Purchase Order 4500073334. Below are the payment details:
+
+```
+Payment Date   | Amount      
+07/09/2026     | INR 47,200.00
+```
+
+Please confirm receipt of the payment at your earliest convenience.
+
+Best regards,  
+Kavya  
+Tarang Foods Private Limited

@@ -1,0 +1,21 @@
+From: Arjun <arjun@saffron.example>
+Date: 2026-08-26
+
+Dear Accounts Team,
+
+Please note that payment for inv 506 and bill no. 507 has been made. Kindly find the internal note from our treasury/AP team below for your reference.
+
+---
+
+Payment Details:  
+Amount: ₹0.73 lakh  
+Payment Date: 26/08/2026  
+Bank Reference (UTR): 642527087918
+
+---
+
+Thank you for your cooperation.
+
+Best regards,  
+Arjun  
+Saffron Hospitality LLP

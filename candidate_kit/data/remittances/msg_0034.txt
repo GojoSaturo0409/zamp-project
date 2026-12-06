@@ -1,0 +1,19 @@
+From: Sanjay <sanjay@rudra.example>
+Date: 2026-09-03
+
+Dear Kestrel Supplies Accounts Team,
+
+Please find below the details of the recent payments made from Rudra Software LLP:
+
+| Date       | Description              | Amount   |
+|------------|--------------------------|----------|
+| 2024-05-15 | Office Software License  | $500.00  |
+| 2024-05-22 | Hardware Supplies        | $1,200.00|
+
+Could you kindly provide a current statement of account reflecting these payments and any outstanding balances?
+
+Thank you for your assistance.
+
+Best regards,  
+Sanjay  
+Rudra Software LLP

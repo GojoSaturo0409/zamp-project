@@ -1,0 +1,14 @@
+From: John <john@jupiter.example>
+Date: 2026-10-21
+
+Dear Accounts Team,
+
+This is to inform you that payment for invoice KS/26-27/0414 has been made by Jupiter Foods Pvt Ltd. The amount of Rs.2,63,783.10 was credited to your account yesterday. The bank reference (UTR) for this transaction is 642523259236.
+
+Please confirm receipt of the payment at your earliest convenience.
+
+Thank you.
+
+Best regards,  
+John  
+Jupiter Foods Pvt Ltd

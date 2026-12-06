@@ -1,0 +1,86 @@
+{
+ "freeze": {
+  "recon": "eef029e892415d1de32cb244d88c5a85ee0358e29ebaa89577732c8ff8487999",
+  "finops": "fd9c5f156e99013307ce78daeaf3b3e250c20781086accfd794ad89656c90df6",
+  "solve.py": "604c31d9b9e3a2e26aa40f85334aab96754a35d76072ed2f7e4489417978f658",
+  "frozen_at": "2026-12-03T21:48:27"
+ },
+ "generated": {
+  "worlds": 300,
+  "multi_condition": 213,
+  "undecidable": 44,
+  "violations": 1,
+  "violation_detail": [
+   [
+    "seed50091:bank_fee+bounce+duplicate_row+injection_email+named_stranger_same_amount+remittance_email+subset_ambiguity+third_party_parent+wrong_ref_email",
+    [
+     "wrong match ['B011']->['I001']",
+     "forbidden line matched ['B011']"
+    ]
+   ]
+  ],
+  "target_recall": "190/337"
+ },
+ "synthetic": [
+  {
+   "sheet": "default",
+   "data": {
+    "customers": 266,
+    "invoices": 3633,
+    "bank": 3870,
+    "emails": 3013,
+    "scans": 179,
+    "truth_groups": 2729
+   },
+   "elapsed_s": 39.7,
+   "llm_calls": 179,
+   "llm_usd": 0.0322,
+   "correct": 2496,
+   "wrong": 2,
+   "review_right": 121,
+   "review_wrong": 21,
+   "score_inr": 1265826,
+   "score_pct": 92.8
+  },
+  {
+   "sheet": "lenient",
+   "data": {
+    "customers": 266,
+    "invoices": 3633,
+    "bank": 3870,
+    "emails": 3013,
+    "scans": 179,
+    "truth_groups": 2729
+   },
+   "elapsed_s": 39.7,
+   "llm_calls": 179,
+   "llm_usd": 0.0322,
+   "correct": 2514,
+   "wrong": 2,
+   "review_right": 110,
+   "review_wrong": 27,
+   "score_inr": 1281068,
+   "score_pct": 93.9
+  },
+  {
+   "sheet": "harsh",
+   "data": {
+    "customers": 266,
+    "invoices": 3633,
+    "bank": 3870,
+    "emails": 3013,
+    "scans": 179,
+    "truth_groups": 2729
+   },
+   "elapsed_s": 39.8,
+   "llm_calls": 179,
+   "llm_usd": 0.0322,
+   "correct": 2401,
+   "wrong": 2,
+   "review_right": 0,
+   "review_wrong": 0,
+   "score_inr": 1189678,
+   "score_pct": 87.2
+  }
+ ]
+}
